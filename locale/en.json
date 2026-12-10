@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Per-reply cost",
+    "description": "Shows how much money each completed reply costs, on its own left-aligned line above that reply's action row, and always visible — older action rows fade out by default while this line stays. The amount uses the reply's real token usage (input, cache hit, output) and the configured unit prices; hover the line for the breakdown. A sun or moon glyph marks whether the reply is priced at peak hours (unit price ×2) or off-peak hours. Unit prices default to DeepSeek Flash and Pro list prices and can be changed by adding a config block for this plugin's row in your profile's cordis.patch.yml, then restarting DSH."
+  }
+}
